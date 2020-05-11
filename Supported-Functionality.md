@@ -2,6 +2,8 @@ The following methods are supported:
 
 - AddNode(T parent, T node)
 - SelectNode(T node)
+- SelectNodes(List<T> node)
+- GetNode()
 - ClearSelect()
 - SetTheme(string theme)
 - SetEditable(bool edit)
@@ -9,5 +11,9 @@ The following methods are supported:
 - ExpandNode(T node)
 - CollapseNode(T node)
 - Expand()
-- (int depth)
 - Collapse()
+
+These callbacks are supported:
+- OnShow
+- OnSelectNode
+- OnMultiSelectNodes
