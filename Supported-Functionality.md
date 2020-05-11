@@ -1,4 +1,4 @@
-The following methods are supported:
+The following **methods** are supported:
 
 - AddNode(T parent, T node)
 - SelectNode(T node)
@@ -13,7 +13,7 @@ The following methods are supported:
 - Expand()
 - Collapse()
 
-These callbacks are supported:
+These **callbacks** are supported:
 - OnShow
 - OnSelectNode
 - OnMultiSelectNodes
